@@ -1,0 +1,1 @@
+{ "name": "leerpaneel", "version": "0.1.0", "description": "Paneel met een les van de dag: filosofie, lichaamstaal, cognitief gedrag en geloof, van MBO tot Master", "types": "./types/index.d.ts" }
